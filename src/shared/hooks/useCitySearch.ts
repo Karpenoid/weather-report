@@ -50,7 +50,7 @@ export const useCitySearch = (query: string) => {
                     setIsError(false);
                 }
             } catch (error) {
-                console.error("Помилка пошуку міст:", error);
+                console.error("City search error:", error);
             } finally {
                 setIsLoading(false);
             }
