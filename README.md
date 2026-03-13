@@ -14,10 +14,10 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Karpenoid/WeatherReport.git 
+   git clone https://github.com/Karpenoid/weather-report.git
     ```
 2. Navigate to the project:
-    ``cd WeatherReport``
+    ``cd weather-report``
 
 3. Install the dependencies:
     ``npm install``
